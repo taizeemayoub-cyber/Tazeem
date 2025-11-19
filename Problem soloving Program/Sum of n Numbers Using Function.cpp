@@ -1,0 +1,17 @@
+#include <stdio.h>
+int sum(int n) {
+    int s=0;
+    for(int i=1; i<=n; i++)
+        s += i;
+    return s;
+}
+
+int main() {
+    int n;
+    printf("Enter n: ");
+    scanf("%d", &n);
+
+    printf("Sum of first %d numbers = %d", n, sum(n));
+    return 0;
+}
+
